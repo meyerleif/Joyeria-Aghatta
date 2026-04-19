@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Joyeria Aghata - Colección exclusiva 2024">
+  <title>Joyeria Aghata | Colección 2026</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Montserrat:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+</head>
+<body>
+  <header>
+    <h1>JOYERÍA AGHATA</h1>
+    <p class="subtitle">Colección Exclusiva 2026</p>
+    <div class="filters">
+  <button class="filter-btn active" data-category="all">Todos</button>
+  <button class="filter-btn" data-category="herrajes">Herrajes</button>
+  <button class="filter-btn" data-category="Collares">Collares</button>
+  <button class="filter-btn" data-category="Pendientes">Pendientes</button>
+  <button class="filter-btn" data-category="Pulseras">Pulseras</button>
+ </div>
+    <div class="cart" id="cart-icon">
+      🛒 <span id="cart-count">0</span>
+    </div>
+  </header>
+
+  <main>
+    <div class="product-grid" id="product-container">
+      <!-- Productos se renderizarán aquí -->
+    </div>
+  </main>
+
+    <!-- Al final del body, antes del script -->
+<div class="cart-modal" id="cart-modal">
+  <div class="cart-content">
+    <span class="close-modal">&times;</span>
+    <h2>Tu Carrito de Compras</h2>
+    <div class="cart-items" id="cart-items">
+      <!-- Los productos del carrito aparecerán aquí -->
+    </div>
+    <div class="cart-total">
+      <strong>Total:</strong> <span id="cart-total-price">$0</span>
+    </div>
+    <button class="checkout-btn">Proceder al Pago</button>
+  </div>
+</div>
+
+  <script src="app.js"></script>
+
+  <div class="image-modal" id="image-modal">
+    <div class="image-modal-content">
+      <span class="close-image-modal" onclick="closeImageModal()">&times;</span>
+      <img id="image-modal-img" src="" alt="">
+      <p id="image-modal-caption"></p>
+    </div>
+  </div>
+
+  <footer>
+    <div class="social-links">
+      <a href="https://wa.me/573214031502" target="_blank" class="social-icon whatsapp">
+        <img src="images/whatsapp-icon.png" alt="WhatsApp">
+      </a>
+      <a href="https://facebook.com/tuJoyeria" target="_blank" class="social-icon facebook">
+        <img src="images/facebook-icon.png" alt="Facebook">
+      </a>
+      <a href="https://instagram.com/tuJoyeria" target="_blank" class="social-icon instagram">
+        <img src="images/instagram-icon.png" alt="Instagram">
+      </a>
+      <a href="https://t.me/tuJoyeria" target="_blank" class="social-icon telegram">
+        <img src="images/telegram-icon.png" alt="Telegram">
+      </a>
+    </div>
+    <p>© 2026 Joyería Aghata. Todos los derechos reservados.</p>
+  </footer>
+</body>
+</html>
