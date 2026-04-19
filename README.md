@@ -1,10 +1,10 @@
-# Joyería Aghata
+# Joyería Aghatta
 
 Colección exclusiva de joyería artesanal 2026.
 
 ## Descripción
 
-Este proyecto es una tienda en línea para Joyería Aghata, especializada en joyería de plata y oro con diseños únicos. Incluye un catálogo interactivo, carrito de compras y integración con WhatsApp para pedidos.
+Este proyecto es una tienda en línea para Joyería Aghatta, especializada en joyería de plata y oro con diseños únicos. Incluye un catálogo interactivo, carrito de compras y integración con WhatsApp para pedidos.
 
 ## Características
 
@@ -43,4 +43,4 @@ Si quieres contribuir, por favor crea un fork y envía un pull request.
 
 ## Licencia
 
-© 2026 Joyería Aghata. Todos los derechos reservados.
+© 2026 Joyería Aghatta. Todos los derechos reservados.
