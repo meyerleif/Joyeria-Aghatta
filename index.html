@@ -3,57 +3,55 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Joyeria Aghatta - Colección exclusiva 2024">
-  <title>Joyeria Aghatta | Colección 2026</title>
+  <meta name="description" content="Joyería Aghatta - colección exclusiva 2026">
+  <title>Joyería Aghatta | Colección 2026</title>
   <link rel="stylesheet" href="styles.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Montserrat:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
 </head>
 <body>
   <header>
     <h1>JOYERÍA AGHATTA</h1>
-    <p class="subtitle">Colección Exclusiva 2026</p>
+    <p class="subtitle">Colección exclusiva 2026</p>
+
     <div class="filters">
-  <button class="filter-btn active" data-category="all">Todos</button>
-  <button class="filter-btn" data-category="Colgantes">Colgantes</button>
-  <button class="filter-btn" data-category="Herrajes">Herrajes</button>
-  <button class="filter-btn" data-category="Collares">Collares</button>
-  <button class="filter-btn" data-category="Pendientes">Pendientes</button>
-  <button class="filter-btn" data-category="Pulseras">Pulseras</button>
- </div>
-    <div class="cart" id="cart-icon">
-      🛒 <span id="cart-count">0</span>
+      <button type="button" class="filter-btn active" data-category="all">Todos</button>
+      <button type="button" class="filter-btn" data-category="Colgantes">Colgantes</button>
+      <button type="button" class="filter-btn" data-category="Herrajes">Herrajes</button>
+      <button type="button" class="filter-btn" data-category="Collares">Collares</button>
+      <button type="button" class="filter-btn" data-category="Pendientes">Pendientes</button>
+      <button type="button" class="filter-btn" data-category="Pulseras">Pulseras</button>
     </div>
+
+    <button type="button" class="cart" id="cart-icon" aria-label="Abrir carrito">
+      🛒 <span id="cart-count">0</span>
+    </button>
   </header>
 
   <main>
     <div class="product-grid" id="product-container">
-      <!-- Productos se renderizarán aquí -->
+      <!-- Los productos se insertan desde app.js -->
     </div>
   </main>
 
-    <!-- Al final del body, antes del script -->
-<div class="cart-modal" id="cart-modal">
-  <div class="cart-content">
-    <span class="close-modal">&times;</span>
-    <h2>Tu Carrito de Compras</h2>
-    <div class="cart-items" id="cart-items">
-      <!-- Los productos del carrito aparecerán aquí -->
+  <div class="cart-modal" id="cart-modal" aria-hidden="true">
+    <div class="cart-content">
+      <button type="button" class="close-modal" aria-label="Cerrar carrito">&times;</button>
+      <h2>Tu carrito de compras</h2>
+      <div class="cart-items" id="cart-items">
+        <!-- Los productos del carrito aparecen aquí -->
+      </div>
+      <div class="cart-total">
+        <strong>Total:</strong> <span id="cart-total-price">$0</span>
+      </div>
+      <button type="button" class="checkout-btn">Proceder al pago</button>
     </div>
-    <div class="cart-total">
-      <strong>Total:</strong> <span id="cart-total-price">$0</span>
-    </div>
-    <button class="checkout-btn">Proceder al Pago</button>
   </div>
-</div>
 
-  <script src="app.js"></script>
-
-  <div class="image-modal" id="image-modal">
+  <div class="image-modal" id="image-modal" aria-hidden="true">
     <div class="image-modal-content">
-      <span class="close-image-modal" onclick="closeImageModal()">&times;</span>
+      <button type="button" class="close-image-modal" onclick="closeImageModal()" aria-label="Cerrar imagen">&times;</button>
       <img id="image-modal-img" src="" alt="">
       <p id="image-modal-caption"></p>
     </div>
@@ -61,20 +59,22 @@
 
   <footer>
     <div class="social-links">
-      <a href="https://wa.me/573214031502" target="_blank" class="social-icon whatsapp">
+      <a href="https://wa.me/573003738276" target="_blank" rel="noopener noreferrer" class="social-icon whatsapp" aria-label="WhatsApp">
         <img src="images/whatsapp-icon.png" alt="WhatsApp">
       </a>
-      <a href="https://facebook.com/tuJoyeria" target="_blank" class="social-icon facebook">
+      <a href="https://facebook.com/tuJoyeria" target="_blank" rel="noopener noreferrer" class="social-icon facebook" aria-label="Facebook">
         <img src="images/facebook-icon.png" alt="Facebook">
       </a>
-      <a href="https://instagram.com/tuJoyeria" target="_blank" class="social-icon instagram">
+      <a href="https://instagram.com/tuJoyeria" target="_blank" rel="noopener noreferrer" class="social-icon instagram" aria-label="Instagram">
         <img src="images/instagram-icon.png" alt="Instagram">
       </a>
-      <a href="https://t.me/tuJoyeria" target="_blank" class="social-icon telegram">
+      <a href="https://t.me/tuJoyeria" target="_blank" rel="noopener noreferrer" class="social-icon telegram" aria-label="Telegram">
         <img src="images/telegram-icon.png" alt="Telegram">
       </a>
     </div>
     <p>© 2026 Joyería Aghatta. Todos los derechos reservados.</p>
   </footer>
+
+  <script src="app.js"></script>
 </body>
 </html>
